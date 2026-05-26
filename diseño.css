@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root{
+    --primary:#7c3aed;
+    --secondary:#ec4899;
+    --dark:#111827;
+    --text:#6b7280;
+    --white:#ffffff;
+    --line:#e5e7eb;
+
+    --shadow:0 10px 28px rgba(0,0,0,.08);
+    --hover:0 18px 38px rgba(0,0,0,.12);
+
+    --radius:22px;
+    --transition:.3s ease;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:
+    radial-gradient(circle at top right, rgba(124,58,237,.06), transparent 25%),
+    radial-gradient(circle at bottom left, rgba(236,72,153,.06), transparent 25%),
+    linear-gradient(135deg,#f8fafc,#eef2ff,#ffffff);
+    min-height:100vh;
+    color:var(--dark);
+    padding-bottom:40px;
+}
+
+h2{
+    text-align:center;
+    font-size:42px;
+    font-weight:800;
+    margin:25px 0;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.grid{
+    width:94%;
+    max-width:1280px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+    gap:24px;
+}
+
+.card{
+    background:var(--white);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:22px;
+    text-align:center;
+    transition:var(--transition);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--hover);
+}
+
+.logo{
+    width:130px;
+    height:130px;
+    margin:auto;
+    margin-bottom:15px;
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+    transition:.3s;
+}
+
+.card:hover .logo{
+    transform:scale(1.08);
+}
+
+
+.logo.wendys{
+    background-image:url("img/Wendys.png");
+}
+
+.logo.pizzahut{
+    background-image:url("img/Pizza hut.jpg");
+}
+
+.logo.pollocampero{
+    background-image:url("img/Campero.jpg");
+}
+
+.logo.hamburguesaclasica{
+    background-image:url("img/Clasica.png");
+}
+
+.logo.papasfritas{
+    background-image:url("img/Papa.jpg");
+}
+
+.logo.combobaconburger{
+    background-image:url("img/Bacon.webp");
+}
+
+.logo.pizzapersonalpepperoni{
+    background-image:url("img/Pizza.jpg");
+}
+
+.logo.pizzasupremamediana{
+    background-image:url("img/Pizzona.jpg");
+}
+
+.logo.pandeajo{
+    background-image:url("img/Panitos.jpg");
+}
+
+.logo.combocampero{
+    background-image:url("img/Pollon.jpg");
+}
+
+.logo.piezadepollo{
+    background-image:url("img/Pollo.jpg");
+}
+
+.logo.camperitos{
+    background-image:url("img/Pollitos.jpg");
+}
+
+.card h3{
+    font-size:22px;
+    font-weight:800;
+    margin-bottom:8px;
+}
+
+.card p{
+    color:var(--text);
+    font-size:15px;
+    margin-bottom:12px;
+}
+
+input[type="number"]{
+    width:90px;
+    padding:10px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    text-align:center;
+    margin-bottom:12px;
+    outline:none;
+}
+
+input[type="number"]:focus{
+    border-color:var(--primary);
+}
+
+button,
+a,
+.btn{
+    border:none;
+    cursor:pointer;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:14px;
+    font-size:14px;
+    font-weight:800;
+    color:white;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    transition:.3s;
+    display:inline-block;
+}
+
+button:hover,
+a:hover,
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.carrito{
+    width:94%;
+    max-width:720px;
+    margin:35px auto;
+    background:white;
+    padding:28px;
+    border-radius:22px;
+    box-shadow:var(--shadow);
+}
+
+.carrito h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.carrito ul{
+    list-style:none;
+    margin-bottom:15px;
+}
+
+.carrito li{
+    background:#f9fafb;
+    padding:12px;
+    margin-bottom:8px;
+    border-radius:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.carrito p{
+    font-size:20px;
+    font-weight:800;
+    margin-bottom:14px;
+}
+
+@media(max-width:768px){
+
+    h2{
+        font-size:30px;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .logo{
+        width:110px;
+        height:110px;
+    }
+
+    .carrito{
+        width:96%;
+    }
+}
